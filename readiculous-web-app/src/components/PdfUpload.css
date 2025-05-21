@@ -1,0 +1,41 @@
+.pdf-upload-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #181a20;
+}
+
+.upload-box {
+  background: #23272f;
+  border: 2px dashed #00e1ff;
+  border-radius: 18px;
+  padding: 64px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.12);
+}
+.upload-title {
+  font-size: 2rem;
+  margin: 24px 0 8px 0;
+  color: #fff;
+}
+.upload-or {
+  color: #aaa;
+  margin: 8px 0;
+}
+.upload-btn {
+  background: #00e1ff;
+  color: #181a20;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  margin-top: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.upload-btn:hover {
+  background: #00b3c6;
+} 

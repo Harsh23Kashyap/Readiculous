@@ -1,0 +1,49 @@
+.sidebar {
+  width: 280px;
+  background: #23272f;
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 24px;
+  box-sizing: border-box;
+}
+
+.sidebar-section {
+  margin-bottom: 40px;
+}
+
+.recent-pdfs {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0 0;
+}
+.recent-pdfs li {
+  padding: 8px 0;
+  border-bottom: 1px solid #333;
+  font-size: 1.1rem;
+}
+
+.ai-budget-bar {
+  margin-top: 12px;
+}
+.budget-bar {
+  background: #333;
+  border-radius: 6px;
+  height: 10px;
+  width: 100%;
+  margin: 8px 0;
+  overflow: hidden;
+}
+.budget-fill {
+  background: #00e1ff;
+  height: 100%;
+  border-radius: 6px 0 0 6px;
+  transition: width 0.3s;
+}
+.budget-label {
+  font-size: 0.9rem;
+  color: #aaa;
+} 
